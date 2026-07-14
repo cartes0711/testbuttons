@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f4f6fb">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="TestButtons">
+
+  <title>TestButtons</title>
+
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <main class="app-shell">
+    <section id="selection-screen" class="screen selection-screen" aria-label="Test auswählen">
+      <h1 class="visually-hidden">TestButtons</h1>
+
+      <div class="button-stack">
+        <button class="choice-button choice-button--blue" type="button" data-text="Test1" data-theme="blue">
+          Test 1
+        </button>
+
+        <button class="choice-button choice-button--green" type="button" data-text="Test2" data-theme="green">
+          Test 2
+        </button>
+      </div>
+    </section>
+
+    <button id="output-screen" class="screen output-screen" type="button" aria-label="Zur Auswahl zurückkehren" hidden>
+      <span id="output-text" class="output-text"></span>
+    </button>
+
+    <noscript>
+      <p class="noscript-message">Diese App benötigt JavaScript.</p>
+    </noscript>
+  </main>
+</body>
+</html>
