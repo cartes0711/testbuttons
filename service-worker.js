@@ -1,16 +1,16 @@
-const CACHE_NAME = "testbuttons-v1";
+const CACHE_NAME = "paul-checkliste-v2";
 
 const APP_SHELL = [
   "./",
   "./index.html",
-  "./styles.css",
-  "./app.js",
-  "./manifest.webmanifest",
-  "./icons/apple-touch-icon.png",
-  "./icons/favicon-32.png",
-  "./icons/icon-192.png",
-  "./icons/icon-512.png",
-  "./icons/icon-maskable-512.png"
+  "./styles.css?v=2",
+  "./app.js?v=2",
+  "./manifest.webmanifest?v=2",
+  "./icons/apple-touch-icon.png?v=2",
+  "./icons/favicon-32.png?v=2",
+  "./icons/icon-192.png?v=2",
+  "./icons/icon-512.png?v=2",
+  "./icons/icon-maskable-512.png?v=2"
 ].map((path) => new URL(path, self.location.href).href);
 
 const OFFLINE_PAGE = new URL("./index.html", self.location.href).href;

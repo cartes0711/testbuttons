@@ -1,26 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
   <defs>
-    <linearGradient id="background" x1="92" y1="52" x2="930" y2="968" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#243654"/>
-      <stop offset="1" stop-color="#0d1628"/>
-    </linearGradient>
-    <linearGradient id="blue" x1="190" y1="210" x2="834" y2="454" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#4d98ff"/>
-      <stop offset="1" stop-color="#075fd6"/>
-    </linearGradient>
-    <linearGradient id="green" x1="190" y1="570" x2="834" y2="814" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#3bd797"/>
-      <stop offset="1" stop-color="#078958"/>
+    <linearGradient id="background" x1="120" y1="50" x2="900" y2="980" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111111"/>
+      <stop offset="1" stop-color="#000000"/>
     </linearGradient>
   </defs>
 
   <rect width="1024" height="1024" fill="url(#background)"/>
-  <circle cx="170" cy="116" r="240" fill="#3b83ee" opacity="0.16"/>
-  <circle cx="880" cy="900" r="260" fill="#1dba77" opacity="0.13"/>
-
-  <rect x="190" y="210" width="644" height="244" rx="82" fill="url(#blue)"/>
-  <rect x="190" y="570" width="644" height="244" rx="82" fill="url(#green)"/>
-
-  <text x="512" y="379" fill="#fff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="170" font-weight="800" text-anchor="middle">T1</text>
-  <text x="512" y="739" fill="#fff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="170" font-weight="800" text-anchor="middle">T2</text>
+  <circle cx="512" cy="512" r="350" fill="#0646ad" stroke="#3985ff" stroke-width="34"/>
+  <path d="M300 520L455 675L740 350" fill="none" stroke="#ffe000" stroke-width="82" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

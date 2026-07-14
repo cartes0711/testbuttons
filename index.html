@@ -3,38 +3,32 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#f4f6fb">
+  <meta name="theme-color" content="#000000">
   <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="default">
-  <meta name="apple-mobile-web-app-title" content="TestButtons">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Paul Checkliste">
 
-  <title>TestButtons</title>
+  <title>Checkliste für Paul</title>
 
-  <link rel="manifest" href="./manifest.webmanifest">
-  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png">
-  <link rel="stylesheet" href="./styles.css">
-  <script src="./app.js" defer></script>
+  <link rel="manifest" href="./manifest.webmanifest?v=2">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png?v=2">
+  <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png?v=2">
+  <link rel="stylesheet" href="./styles.css?v=2">
+  <script src="./app.js?v=2" defer></script>
 </head>
 <body>
-  <main class="app-shell">
-    <section id="selection-screen" class="screen selection-screen" aria-label="Test auswählen">
-      <h1 class="visually-hidden">TestButtons</h1>
+  <main id="app" class="app-shell">
+    <section id="screen" class="screen screen--start" aria-live="polite" aria-atomic="true">
+      <div class="screen-content">
+        <h1 id="screen-title" class="screen-title" tabindex="-1">Checkliste für Paul</h1>
 
-      <div class="button-stack">
-        <button class="choice-button choice-button--blue" type="button" data-text="Test1" data-theme="blue">
-          Test 1
-        </button>
-
-        <button class="choice-button choice-button--green" type="button" data-text="Test2" data-theme="green">
-          Test 2
-        </button>
+        <div id="actions" class="actions">
+          <button class="app-button app-button--start" type="button" data-action="start">
+            Los geht’s
+          </button>
+        </div>
       </div>
     </section>
-
-    <button id="output-screen" class="screen output-screen" type="button" aria-label="Zur Auswahl zurückkehren" hidden>
-      <span id="output-text" class="output-text"></span>
-    </button>
 
     <noscript>
       <p class="noscript-message">Diese App benötigt JavaScript.</p>
