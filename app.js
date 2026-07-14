@@ -57,7 +57,7 @@ function showStart() {
   currentStep = 0;
   setScreen(
     "start",
-    "Checkliste für Paul",
+    "Checkliste am Morgen",
     [createButton("Los geht’s", "start", "start")]
   );
 }

@@ -1,16 +1,18 @@
-const CACHE_NAME = "paul-checkliste-v2";
+const CACHE_NAME = "morgen-checkliste-v3";
 
 const APP_SHELL = [
   "./",
   "./index.html",
-  "./styles.css?v=2",
-  "./app.js?v=2",
-  "./manifest.webmanifest?v=2",
-  "./icons/apple-touch-icon.png?v=2",
-  "./icons/favicon-32.png?v=2",
-  "./icons/icon-192.png?v=2",
-  "./icons/icon-512.png?v=2",
-  "./icons/icon-maskable-512.png?v=2"
+  "./styles.css?v=3",
+  "./app.js?v=3",
+  "./manifest.webmanifest?v=3",
+  "./fonts/carlito-400.woff2",
+  "./fonts/carlito-700.woff2",
+  "./icons/apple-touch-icon.png?v=3",
+  "./icons/favicon-32.png?v=3",
+  "./icons/icon-192.png?v=3",
+  "./icons/icon-512.png?v=3",
+  "./icons/icon-maskable-512.png?v=3"
 ].map((path) => new URL(path, self.location.href).href);
 
 const OFFLINE_PAGE = new URL("./index.html", self.location.href).href;
