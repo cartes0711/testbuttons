@@ -24,8 +24,8 @@ const checklist = [
     reminder: "Hol jetzt deinen Haustürschlüssel!"
   },
   {
-    question: "Hast du die Haustür abgeschlossen und die Alarmanlage aktiviert?",
-    reminder: "Schließe jetzt die Haustür ab und aktiviere die Alarmanlage!"
+    question: "Hast du die Haustür abgeschlossen und alles gesichert?",
+    reminder: "Schließe jetzt die Haustür ab und sichere alles!"
   }
 ];
 
