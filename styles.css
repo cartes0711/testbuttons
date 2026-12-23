@@ -1,5 +1,5 @@
 @font-face {
-  font-family: "Paul Calibri";
+  font-family: "P. Calibri";
   src:
     local("Calibri"),
     local("Calibri Regular"),
@@ -10,7 +10,7 @@
 }
 
 @font-face {
-  font-family: "Paul Calibri";
+  font-family: "P. Calibri";
   src:
     local("Calibri Bold"),
     url("./fonts/carlito-700.woff2") format("woff2");
@@ -78,7 +78,7 @@ button {
   max-width: 100%;
   margin: 0;
   color: #ffe000;
-  font-family: "Paul Calibri", Calibri, Arial, sans-serif;
+  font-family: "P. Calibri", Calibri, Arial, sans-serif;
   font-size: clamp(1.45rem, min(5.8vw, 5.4vh), 4rem);
   font-weight: 700;
   letter-spacing: -0.02em;
